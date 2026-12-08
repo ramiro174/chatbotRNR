@@ -31,12 +31,14 @@ class GuetzaConversation extends Conversation
     protected string $orientacionNecesitas;
     protected string $QuieresSaberSituacionRiesgo;
     protected string $QuieresSabernecesitarServicioEmergencia;
+    protected string $QuieresSaberCasoHeridaLesion;
 
     protected string $AquiTengoOpcionesParaTi;
     protected string $AlgunaVezHanEmpujadoGolpeadoAgreFisicamente;
     protected string $HasSentidoMiedoSobreTuSeguridad;
     protected string $HasTenidoLesionesFisicas;
     protected string $TuParejaFamiliarAlguienCercanoObligadoEnganadoConsumas;
+    protected string $QuieresSaberqueHacerHeridaLesion;
     protected string $AlguienCercanoCriticaMenospreciaBurla;
     protected string $SientesAlguienTuVidaLimitaTusDesiciones;
     protected string $TeHanExcluidoDeliberadamenteDeActividades;
